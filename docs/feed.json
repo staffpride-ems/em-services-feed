@@ -1,15 +1,31 @@
 {
- "updated": "2026-12-10T07:02:29+00:00",
+ "updated": "2026-12-11T06:53:38+00:00",
  "profile": {
   "username": "emservices",
   "name": "EM Services",
   "avatar": "img/profiel.jpg",
-  "posts": 94,
-  "followers": 193,
+  "posts": 96,
+  "followers": 195,
   "following": 139,
   "url": "https://www.instagram.com/emservices/"
  },
  "posts": [
+  {
+   "id": "17920800456494067",
+   "type": "VIDEO",
+   "link": "https://www.instagram.com/reel/DgxIWUnIfo2/",
+   "image": "img/17920800456494067.jpg",
+   "caption": "",
+   "timestamp": "2026-12-10T12:15:23+0000"
+  },
+  {
+   "id": "17982273390170952",
+   "type": "VIDEO",
+   "link": "https://www.instagram.com/reel/Dgw-K_TIBDg/",
+   "image": "img/17982273390170952.jpg",
+   "caption": "Audi Q3 Sportback with LED tail lights, but no dynamic indicators. 🔧\nThe BCM was coded in VCDS, but the lights stayed on a static blink. Not every LED tail light can sweep, and these couldn't. Fitted the right tail light",
+   "timestamp": "2026-12-10T10:46:59+0000"
+  },
   {
    "id": "18224967307356740",
    "type": "VIDEO",
@@ -31,7 +47,7 @@
    "type": "VIDEO",
    "link": "https://www.instagram.com/reel/DgLPznMIVZ_/",
    "image": "img/17957647035325913.jpg",
-   "caption": "Golf 8 GTI with \"Travel Assist currently not available\" and fault B17B8 – steering wheel touch detection (KLR) sensor malfunction. 🔧\n\nThe usual dealer route is a complete new steering wheel. We went straight to the sourc",
+   "caption": "Golf 8 GTI with \"Travel Assist currently not available\" and fault B17B8 – steering wheel touch detection (KLR) sensor malfunction. 🔧\nThe usual dealer route is a complete new steering wheel. We went straight to the source",
    "timestamp": "2026-11-25T19:11:13+0000"
   },
   {
@@ -89,22 +105,6 @@
    "image": "img/17927374461148819.jpg",
    "caption": "Audi Q2 1.0 TFSI\nECU-UPDATE",
    "timestamp": "2025-11-13T18:35:27+0000"
-  },
-  {
-   "id": "18145222984403691",
-   "type": "VIDEO",
-   "link": "https://www.instagram.com/reel/DNFuRrxI48X/",
-   "image": "img/18145222984403691.jpg",
-   "caption": "Audi Q3 F3 Dynamic turnsignals #audiq3 #dynamicturnsignal #emservices",
-   "timestamp": "2025-08-08T09:45:40+0000"
-  },
-  {
-   "id": "17913518307080635",
-   "type": "VIDEO",
-   "link": "https://www.instagram.com/reel/DMDLQN-IVLG/",
-   "image": "img/17913518307080635.jpg",
-   "caption": "Storing: keuzehendel. Doorrijden mogelijk. Werkplaats opzoeken alstublieft.\nWagen niet in positie P verlaten\n\nVeelvoorkomende Storing bij jonge VAG auto's met de electronische pookknop, waaronder:\n\nGolf 8\nTiguan\nCaddy\n\nA",
-   "timestamp": "2025-07-13T13:39:49+0000"
   }
  ]
 }
